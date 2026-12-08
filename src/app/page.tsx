@@ -1,15 +1,6 @@
-import { Header } from "@/components/sections/header";
-import { Hero } from "@/components/sections/hero";
-import { Services } from "@/components/sections/services";
-import { Footer } from "@/components/sections/footer";
+import { redirect } from "next/navigation";
 
+// Projeto separado só para o croqui: a raiz vai direto para a área do profissional.
 export default function Home() {
-  return (
-    <main className="min-h-screen">
-      <Header />
-      <Hero />
-      <Services />
-      <Footer />
-    </main>
-  );
+  redirect("/profissional/croqui");
 }
