@@ -12,7 +12,7 @@ function senhaConfere(enviada: string, esperada: string): boolean {
 }
 
 export async function POST(req: Request) {
-  const senhaConfigurada = process.env.ADMIN_PASSWORD;
+  const senhaConfigurada = process.env.SENHA_DO_ADMINISTRADOR;
   const segredo = process.env.SESSION_SECRET;
   if (!senhaConfigurada || !segredo) {
     return NextResponse.json({ erro: "Login não configurado no servidor." }, { status: 500 });
